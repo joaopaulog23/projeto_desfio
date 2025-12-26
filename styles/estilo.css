@@ -1,0 +1,63 @@
+html,
+body {
+    height: 100%;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.container {
+    max-width: 1024px;
+    margin: auto;
+    margin-top: 50px;
+    justify-content: center;
+    background-color: #fff;
+    padding: 25px;
+}
+.des-title h1 {
+    color: #eeebeb;
+    font-size: 50px;
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    text-shadow: rgb(235, 235, 242);
+}
+h2 {
+    margin-top: 80px;
+    background-color: rgba(0, 0, 0, 0.6);
+    width: 20%;
+    color: #fff;
+    padding: 10px 10px;
+    margin: auto;
+    font-size: 15px;
+    text-align: center;
+    border-radius: 2px;
+}
+body {
+    background-image: url('../imagens/bg-2.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: auto;
+}
+.banner {
+    display: flex;
+    justify-content: center;
+}
+.banner{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+.card-img img {
+    width: 330px;
+    height: 220px;
+    border-bottom: 25px solid #121730;
+}
+
+.text {
+    position: relative;
+    margin-top: -25px;
+    color: #fff;
+    margin-left: 10px;
+}
